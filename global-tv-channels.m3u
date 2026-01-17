@@ -1,0 +1,79 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="cctv1" tvg-name="CCTV1" tvg-logo="https://live.v1.mk/logo/cctv1.png" group-title="中国",CCTV1
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv1
+#EXTINF:-1 tvg-id="cctv2" tvg-name="CCTV2" tvg-logo="https://live.v1.mk/logo/cctv2.png" group-title="中国",CCTV2
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv2
+#EXTINF:-1 tvg-id="cctv3" tvg-name="CCTV3" tvg-logo="https://live.v1.mk/logo/cctv3.png" group-title="中国",CCTV3
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv3
+#EXTINF:-1 tvg-id="cctv4" tvg-name="CCTV4" tvg-logo="https://live.v1.mk/logo/cctv4.png" group-title="中国",CCTV4
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv4
+#EXTINF:-1 tvg-id="cctv5" tvg-name="CCTV5" tvg-logo="https://live.v1.mk/logo/cctv5.png" group-title="中国",CCTV5
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv5
+#EXTINF:-1 tvg-id="cctv6" tvg-name="CCTV6" tvg-logo="https://live.v1.mk/logo/cctv6.png" group-title="中国",CCTV6
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv6
+#EXTINF:-1 tvg-id="cctv7" tvg-name="CCTV7" tvg-logo="https://live.v1.mk/logo/cctv7.png" group-title="中国",CCTV7
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv7
+#EXTINF:-1 tvg-id="cctv8" tvg-name="CCTV8" tvg-logo="https://live.v1.mk/logo/cctv8.png" group-title="中国",CCTV8
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv8
+#EXTINF:-1 tvg-id="cctv9" tvg-name="CCTV9" tvg-logo="https://live.v1.mk/logo/cctv9.png" group-title="中国",CCTV9
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv9
+#EXTINF:-1 tvg-id="cctv10" tvg-name="CCTV10" tvg-logo="https://live.v1.mk/logo/cctv10.png" group-title="中国",CCTV10
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv10
+#EXTINF:-1 tvg-id="bbc" tvg-name="BBC" tvg-logo="https://live.v1.mk/logo/bbc.png" group-title="英国",BBC One
+http://stream.bbc.co.uk/bbc1
+#EXTINF:-1 tvg-id="bbc2" tvg-name="BBC2" tvg-logo="https://live.v1.mk/logo/bbc2.png" group-title="英国",BBC Two
+http://stream.bbc.co.uk/bbc2
+#EXTINF:-1 tvg-id="itv1" tvg-name="ITV1" tvg-logo="https://live.v1.mk/logo/itv1.png" group-title="英国",ITV1
+http://stream.itv.com/itv1
+#EXTINF:-1 tvg-id="france2" tvg-name="France 2" tvg-logo="https://live.v1.mk/logo/france2.png" group-title="法国",France 2
+http://stream.francetv.fr/france2
+#EXTINF:-1 tvg-id="france3" tvg-name="France 3" tvg-logo="https://live.v1.mk/logo/france3.png" group-title="法国",France 3
+http://stream.francetv.fr/france3
+#EXTINF:-1 tvg-id="nbc" tvg-name="NBC" tvg-logo="https://live.v1.mk/logo/nbc.png" group-title="美国",NBC
+http://stream.nbcsports.com/nbc
+#EXTINF:-1 tvg-id="cbs" tvg-name="CBS" tvg-logo="https://live.v1.mk/logo/cbs.png" group-title="美国",CBS
+http://stream.cbs.com/cbslive
+#EXTINF:-1 tvg-id="abc" tvg-name="ABC" tvg-logo="https://live.v1.mk/logo/abc.png" group-title="美国",ABC
+http://stream.abc.go.com/abcnow
+#EXTINF:-1 tvg-id="fox" tvg-name="FOX" tvg-logo="https://live.v1.mk/logo/fox.png" group-title="美国",FOX
+http://stream.fox.com/foxnow
+#EXTINF:-1 tvg-id="zdf" tvg-name="ZDF" tvg-logo="https://live.v1.mk/logo/zdf.png" group-title="德国",ZDF
+http://stream.zdf.de/zdf
+#EXTINF:-1 tvg-id="ard" tvg-name="ARD" tvg-logo="https://live.v1.mk/logo/ard.png" group-title="德国",ARD
+http://stream.ard.de/ard
+#EXTINF:-1 tvg-id="nrk" tvg-name="NRK1" tvg-logo="https://live.v1.mk/logo/nrk1.png" group-title="挪威",NRK1
+http://stream.nrk.no/nrk1
+#EXTINF:-1 tvg-id="svt" tvg-name="SVT1" tvg-logo="https://live.v1.mk/logo/svt1.png" group-title="瑞典",SVT1
+http://stream.svt.se/svt1
+#EXTINF:-1 tvg-id="tv2" tvg-name="TV2" tvg-logo="https://live.v1.mk/logo/tv2.png" group-title="丹麦",TV2
+http://stream.tv2.dk/tv2
+#EXTINF:-1 tvg-id="rte1" tvg-name="RTE1" tvg-logo="https://live.v1.mk/logo/rte1.png" group-title="爱尔兰",RTE One
+http://stream.rte.ie/rte1
+#EXTINF:-1 tvg-id="tvp1" tvg-name="TVP1" tvg-logo="https://live.v1.mk/logo/tvp1.png" group-title="波兰",TVP1
+http://stream.tvp.pl/tvp1
+#EXTINF:-1 tvg-id="ctvn" tvg-name="CTV" tvg-logo="https://live.v1.mk/logo/ctv.png" group-title="加拿大",CTV
+http://stream.ctv.ca/ctvlive
+#EXTINF:-1 tvg-id="tvcanada" tvg-name="CBC" tvg-logo="https://live.v1.mk/logo/cbc.png" group-title="加拿大",CBC
+http://stream.cbc.ca/cbcnow
+#EXTINF:-1 tvg-id="sbs" tvg-name="SBS" tvg-logo="https://live.v1.mk/logo/sbs.png" group-title="澳大利亚",SBS
+http://stream.sbs.com.au/sbslive
+#EXTINF:-1 tvg-id="abc_au" tvg-name="ABC" tvg-logo="https://live.v1.mk/logo/abc_au.png" group-title="澳大利亚",ABC
+http://stream.abc.net.au/abcnow
+#EXTINF:-1 tvg-id="nhk" tvg-name="NHK" tvg-logo="https://live.v1.mk/logo/nhk.png" group-title="日本",NHK
+http://stream.nhk.or.jp/nhk
+#EXTINF:-1 tvg-id="tbs" tvg-name="TBS" tvg-logo="https://live.v1.mk/logo/tbs.png" group-title="日本",TBS
+http://stream.tbs.co.jp/tbslive
+#EXTINF:-1 tvg-id="kbs" tvg-name="KBS" tvg-logo="https://live.v1.mk/logo/kbs.png" group-title="韩国",KBS1
+http://stream.kbs.co.kr/kbs1
+#EXTINF:-1 tvg-id="sbs_kr" tvg-name="SBS" tvg-logo="https://live.v1.mk/logo/sbs_kr.png" group-title="韩国",SBS
+http://stream.sbs.co.kr/sbslive
+#EXTINF:-1 tvg-id="star_sports" tvg-name="Star Sports" tvg-logo="https://live.v1.mk/logo/starsports.png" group-title="印度",Star Sports 1
+http://stream.starsports.com/starsports1
+#EXTINF:-1 tvg-id="dd_national" tvg-name="DD National" tvg-logo="https://live.v1.mk/logo/dd.png" group-title="印度",DD National
+http://stream.doordarshan.gov.in/dd1
+#EXTINF:-1 tvg-id="rai1" tvg-name="Rai 1" tvg-logo="https://live.v1.mk/logo/rai1.png" group-title="意大利",Rai 1
+http://stream.rai.it/rai1
+#EXTINF:-1 tvg-id="canale5" tvg-name="Canale 5" tvg-logo="https://live.v1.mk/logo/canale5.png" group-title="意大利",Canale 5
+http://stream.mediaset.it/canale5
+#EXTINF:-1 tvg-id="rtve" tvg-name="RTVE" tvg-logo="https://live.v1.mk/logo/rtve.png" group-title="西班牙",La 1
+http://stream.rtve.es/la1

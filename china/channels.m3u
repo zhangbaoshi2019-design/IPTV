@@ -1,0 +1,63 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="cctv1" tvg-name="CCTV-1 综合" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv1.png",CCTV-1 综合
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv1
+#EXTINF:-1 tvg-id="cctv2" tvg-name="CCTV-2 财经" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv2.png",CCTV-2 财经
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv2
+#EXTINF:-1 tvg-id="cctv3" tvg-name="CCTV-3 综艺" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv3.png",CCTV-3 综艺
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv3
+#EXTINF:-1 tvg-id="cctv4" tvg-name="CCTV-4 国际" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv4.png",CCTV-4 国际
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv4
+#EXTINF:-1 tvg-id="cctv5" tvg-name="CCTV-5 体育" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv5.png",CCTV-5 体育
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv5
+#EXTINF:-1 tvg-id="cctv5+" tvg-name="CCTV-5+ 体育赛事" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv5plus.png",CCTV-5+ 体育赛事
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv5plus
+#EXTINF:-1 tvg-id="cctv6" tvg-name="CCTV-6 电影" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv6.png",CCTV-6 电影
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv6
+#EXTINF:-1 tvg-id="cctv7" tvg-name="CCTV-7 国防军事" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv7.png",CCTV-7 国防军事
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv7
+#EXTINF:-1 tvg-id="cctv8" tvg-name="CCTV-8 电视剧" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv8.png",CCTV-8 电视剧
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv8
+#EXTINF:-1 tvg-id="cctv9" tvg-name="CCTV-9 纪录" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv9.png",CCTV-9 纪录
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv9
+#EXTINF:-1 tvg-id="cctv10" tvg-name="CCTV-10 科教" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv10.png",CCTV-10 科教
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv10
+#EXTINF:-1 tvg-id="cctv11" tvg-name="CCTV-11 戏曲" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv11.png",CCTV-11 戏曲
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv11
+#EXTINF:-1 tvg-id="cctv12" tvg-name="CCTV-12 社会与法" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv12.png",CCTV-12 社会与法
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv12
+#EXTINF:-1 tvg-id="cctv13" tvg-name="CCTV-13 新闻" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv13.png",CCTV-13 新闻
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv13
+#EXTINF:-1 tvg-id="cctv14" tvg-name="CCTV-14 少儿" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv14.png",CCTV-14 少儿
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv14
+#EXTINF:-1 tvg-id="cctv15" tvg-name="CCTV-15 音乐" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv15.png",CCTV-15 音乐
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv15
+#EXTINF:-1 tvg-id="cctv16" tvg-name="CCTV-16 奥运" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv16.png",CCTV-16 奥运
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv16
+#EXTINF:-1 tvg-id="cctv17" tvg-name="CCTV-17 农业" group-title="中央电视台" tvg-logo="https://epg.112114.xyz/logo/cctv17.png",CCTV-17 农业
+http://iptv.cdntech.com:8888/iptv/play.php?path=cctv17
+#EXTINF:-1 tvg-id="bj" tvg-name="北京卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/bj.png",北京卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=bjws
+#EXTINF:-1 tvg-id="sh" tvg-name="上海东方卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/sh.png",东方卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=shws
+#EXTINF:-1 tvg-id="gd" tvg-name="广东卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/gd.png",广东卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=gdws
+#EXTINF:-1 tvg-id="zj" tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/zj.png",浙江卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=zjws
+#EXTINF:-1 tvg-id="jx" tvg-name="江西卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/jx.png",江西卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=jxws
+#EXTINF:-1 tvg-id="hn" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/hn.png",湖南卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=hnws
+#EXTINF:-1 tvg-id="hb" tvg-name="湖北卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/hb.png",湖北卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=hbws
+#EXTINF:-1 tvg-id="sc" tvg-name="四川卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/sc.png",四川卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=scws
+#EXTINF:-1 tvg-id="tj" tvg-name="天津卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/tj.png",天津卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=tjws
+#EXTINF:-1 tvg-id="sd" tvg-name="山东卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/sd.png",山东卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=sdws
+#EXTINF:-1 tvg-id="sx" tvg-name="陕西卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/sx.png",陕西卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=sxws
+#EXTINF:-1 tvg-id="ahtv" tvg-name="安徽卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/ah.png",安徽卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=ahws
+#EXTINF:-1 tvg-id="jsts" tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="https://epg.112114.xyz/logo/js.png",江苏卫视
+http://iptv.cdntech.com:8888/iptv/play.php?path=jsws

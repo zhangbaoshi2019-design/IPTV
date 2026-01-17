@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="nbc" tvg-name="NBC" group-title="主流电视网" tvg-logo="https://live.v1.mk/logo/nbc.png",NBC
+http://stream.nbcsports.com/nbc
+#EXTINF:-1 tvg-id="cbs" tvg-name="CBS" group-title="主流电视网" tvg-logo="https://live.v1.mk/logo/cbs.png",CBS
+http://stream.cbs.com/cbslive
+#EXTINF:-1 tvg-id="abc" tvg-name="ABC" group-title="主流电视网" tvg-logo="https://live.v1.mk/logo/abc.png",ABC
+http://stream.abc.go.com/abcnow
+#EXTINF:-1 tvg-id="fox" tvg-name="FOX" group-title="主流电视网" tvg-logo="https://live.v1.mk/logo/fox.png",FOX
+http://stream.fox.com/foxnow
+#EXTINF:-1 tvg-id="cnn" tvg-name="CNN" group-title="新闻频道" tvg-logo="https://live.v1.mk/logo/cnn.png",CNN
+http://stream.cnn.com/cnnlive
+#EXTINF:-1 tvg-id="cnbc" tvg-name="CNBC" group-title="新闻频道" tvg-logo="https://live.v1.mk/logo/cnbc.png",CNBC
+http://stream.cnbc.com/cnbclive
+#EXTINF:-1 tvg-id="espn" tvg-name="ESPN" group-title="体育频道" tvg-logo="https://live.v1.mk/logo/espn.png",ESPN
+http://stream.espn.com/espnlive
+#EXTINF:-1 tvg-id="nfl" tvg-name="NFL Network" group-title="体育频道" tvg-logo="https://live.v1.mk/logo/nfl.png",NFL Network
+http://stream.nfl.com/nflnetwork
+#EXTINF:-1 tvg-id="nba" tvg-name="NBA TV" group-title="体育频道" tvg-logo="https://live.v1.mk/logo/nbatv.png",NBA TV
+http://stream.nba.com/nbatv
+#EXTINF:-1 tvg-id="mlb" tvg-name="MLB Network" group-title="体育频道" tvg-logo="https://live.v1.mk/logo/mlbnetwork.png",MLB Network
+http://stream.mlb.com/mlbnetwork
+#EXTINF:-1 tvg-id="hbo" tvg-name="HBO" group-title="高级频道" tvg-logo="https://live.v1.mk/logo/hbo.png",HBO
+http://stream.hbo.com/hbolive
+#EXTINF:-1 tvg-id="showtime" tvg-name="Showtime" group-title="高级频道" tvg-logo="https://live.v1.mk/logo/showtime.png",Showtime
+http://stream.showtime.com/showtimelive
+#EXTINF:-1 tvg-id="hgtv" tvg-name="HGTV" group-title="生活方式" tvg-logo="https://live.v1.mk/logo/hgtv.png",HGTV
+http://stream.hgtv.com/hgtvlive
+#EXTINF:-1 tvg-id="food" tvg-name="Food Network" group-title="生活方式" tvg-logo="https://live.v1.mk/logo/foodnetwork.png",Food Network
+http://stream.foodnetwork.com/foodlive
+#EXTINF:-1 tvg-id="discovery" tvg-name="Discovery" group-title="纪录频道" tvg-logo="https://live.v1.mk/logo/discovery.png",Discovery
+http://stream.discovery.com/discoverylive
+#EXTINF:-1 tvg-id="animal" tvg-name="Animal Planet" group-title="纪录频道" tvg-logo="https://live.v1.mk/logo/animalplanet.png",Animal Planet
+http://stream.animalplanet.com/animalplanetlive
+#EXTINF:-1 tvg-id="natgeo" tvg-name="National Geographic" group-title="纪录频道" tvg-logo="https://live.v1.mk/logo/natgeo.png",National Geographic
+http://stream.nationalgeographic.com/natgeolive
+#EXTINF:-1 tvg-id="cartoon" tvg-name="Cartoon Network" group-title="儿童频道" tvg-logo="https://live.v1.mk/logo/cartoonnetwork.png",Cartoon Network
+http://stream.cartoonnetwork.com/cartoonlive
+#EXTINF:-1 tvg-id="disney" tvg-name="Disney Channel" group-title="儿童频道" tvg-logo="https://live.v1.mk/logo/disney.png",Disney Channel
+http://stream.disney.com/disneylive

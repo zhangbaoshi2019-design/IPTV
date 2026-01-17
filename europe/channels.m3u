@@ -1,0 +1,65 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="bbc1" tvg-name="BBC One" group-title="英国" tvg-logo="https://live.v1.mk/logo/bbc1.png",BBC One
+http://stream.bbc.co.uk/bbc1
+#EXTINF:-1 tvg-id="bbc2" tvg-name="BBC Two" group-title="英国" tvg-logo="https://live.v1.mk/logo/bbc2.png",BBC Two
+http://stream.bbc.co.uk/bbc2
+#EXTINF:-1 tvg-id="bbcthree" tvg-name="BBC Three" group-title="英国" tvg-logo="https://live.v1.mk/logo/bbc3.png",BBC Three
+http://stream.bbc.co.uk/bbc3
+#EXTINF:-1 tvg-id="bbcfour" tvg-name="BBC Four" group-title="英国" tvg-logo="https://live.v1.mk/logo/bbc4.png",BBC Four
+http://stream.bbc.co.uk/bbc4
+#EXTINF:-1 tvg-id="itv1" tvg-name="ITV1" group-title="英国" tvg-logo="https://live.v1.mk/logo/itv1.png",ITV1
+http://stream.itv.com/itv1
+#EXTINF:-1 tvg-id="itv2" tvg-name="ITV2" group-title="英国" tvg-logo="https://live.v1.mk/logo/itv2.png",ITV2
+http://stream.itv.com/itv2
+#EXTINF:-1 tvg-id="itv3" tvg-name="ITV3" group-title="英国" tvg-logo="https://live.v1.mk/logo/itv3.png",ITV3
+http://stream.itv.com/itv3
+#EXTINF:-1 tvg-id="itv4" tvg-name="ITV4" group-title="英国" tvg-logo="https://live.v1.mk/logo/itv4.png",ITV4
+http://stream.itv.com/itv4
+#EXTINF:-1 tvg-id="channel4" tvg-name="Channel 4" group-title="英国" tvg-logo="https://live.v1.mk/logo/channel4.png",Channel 4
+http://stream.channel4.com/channel4
+#EXTINF:-1 tvg-id="channel5" tvg-name="Channel 5" group-title="英国" tvg-logo="https://live.v1.mk/logo/channel5.png",Channel 5
+http://stream.channel5.com/channel5
+#EXTINF:-1 tvg-id="france2" tvg-name="France 2" group-title="法国" tvg-logo="https://live.v1.mk/logo/france2.png",France 2
+http://stream.francetv.fr/france2
+#EXTINF:-1 tvg-id="france3" tvg-name="France 3" group-title="法国" tvg-logo="https://live.v1.mk/logo/france3.png",France 3
+http://stream.francetv.fr/france3
+#EXTINF:-1 tvg-id="france4" tvg-name="France 4" group-title="法国" tvg-logo="https://live.v1.mk/logo/france4.png",France 4
+http://stream.francetv.fr/france4
+#EXTINF:-1 tvg-id="france5" tvg-name="France 5" group-title="法国" tvg-logo="https://live.v1.mk/logo/france5.png",France 5
+http://stream.francetv.fr/france5
+#EXTINF:-1 tvg-id="zdf" tvg-name="ZDF" group-title="德国" tvg-logo="https://live.v1.mk/logo/zdf.png",ZDF
+http://stream.zdf.de/zdf
+#EXTINF:-1 tvg-id="ard" tvg-name="ARD" group-title="德国" tvg-logo="https://live.v1.mk/logo/ard.png",ARD
+http://stream.ard.de/ard
+#EXTINF:-1 tvg-id="rtl" tvg-name="RTL" group-title="德国" tvg-logo="https://live.v1.mk/logo/rtl.png",RTL
+http://stream.rtl.de/rtl
+#EXTINF:-1 tvg-id="nrk1" tvg-name="NRK1" group-title="挪威" tvg-logo="https://live.v1.mk/logo/nrk1.png",NRK1
+http://stream.nrk.no/nrk1
+#EXTINF:-1 tvg-id="nrk2" tvg-name="NRK2" group-title="挪威" tvg-logo="https://live.v1.mk/logo/nrk2.png",NRK2
+http://stream.nrk.no/nrk2
+#EXTINF:-1 tvg-id="nrk3" tvg-name="NRK3" group-title="挪威" tvg-logo="https://live.v1.mk/logo/nrk3.png",NRK3
+http://stream.nrk.no/nrk3
+#EXTINF:-1 tvg-id="svt1" tvg-name="SVT1" group-title="瑞典" tvg-logo="https://live.v1.mk/logo/svt1.png",SVT1
+http://stream.svt.se/svt1
+#EXTINF:-1 tvg-id="svt2" tvg-name="SVT2" group-title="瑞典" tvg-logo="https://live.v1.mk/logo/svt2.png",SVT2
+http://stream.svt.se/svt2
+#EXTINF:-1 tvg-id="tv2" tvg-name="TV 2" group-title="瑞典" tvg-logo="https://live.v1.mk/logo/tv2_se.png",TV 2
+http://stream.tv2.se/tv2
+#EXTINF:-1 tvg-id="tv2_dk" tvg-name="TV 2" group-title="丹麦" tvg-logo="https://live.v1.mk/logo/tv2_dk.png",TV 2
+http://stream.tv2.dk/tv2
+#EXTINF:-1 tvg-id="rai1" tvg-name="Rai 1" group-title="意大利" tvg-logo="https://live.v1.mk/logo/rai1.png",Rai 1
+http://stream.rai.it/rai1
+#EXTINF:-1 tvg-id="rai2" tvg-name="Rai 2" group-title="意大利" tvg-logo="https://live.v1.mk/logo/rai2.png",Rai 2
+http://stream.rai.it/rai2
+#EXTINF:-1 tvg-id="rai3" tvg-name="Rai 3" group-title="意大利" tvg-logo="https://live.v1.mk/logo/rai3.png",Rai 3
+http://stream.rai.it/rai3
+#EXTINF:-1 tvg-id="rtve" tvg-name="La 1" group-title="西班牙" tvg-logo="https://live.v1.mk/logo/rtve.png",La 1
+http://stream.rtve.es/la1
+#EXTINF:-1 tvg-id="tve2" tvg-name="La 2" group-title="西班牙" tvg-logo="https://live.v1.mk/logo/rtve2.png",La 2
+http://stream.rtve.es/la2
+#EXTINF:-1 tvg-id="tele5" tvg-name="Tele 5" group-title="西班牙" tvg-logo="https://live.v1.mk/logo/tele5.png",Tele 5
+http://stream.tele5.es/tele5
+#EXTINF:-1 tvg-id="eurosport" tvg-name="Eurosport" group-title="欧洲体育" tvg-logo="https://live.v1.mk/logo/eurosport.png",Eurosport
+http://stream.eurosport.com/eurosport
+#EXTINF:-1 tvg-id="euronews" tvg-name="Euronews" group-title="欧洲新闻" tvg-logo="https://live.v1.mk/logo/euronews.png",Euronews
+http://stream.euronews.com/euronews
